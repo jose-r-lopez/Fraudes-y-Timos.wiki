@@ -1,4 +1,4 @@
-Bienvenido al wiki de Fraudes y Timos wiki!
+¡Bienvenido al wiki de Fraudes y Timos!
 
 - **📊 Niveles de Falsificaciones**
 - **💵 Timos con pagos por adelantado (Advance fee scams)**
