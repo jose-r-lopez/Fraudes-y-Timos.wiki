@@ -12,6 +12,7 @@
 - **🎒 Cibermulas de dinero y otros delitos estafa**
 - **🚨 Estafas que involucran crear alarma a la víctima para que actúe irresponsablemente (bancos, servicios, correo...)**
 - **🐟 🦈 Phising y Spear Phising**
-- **📟 [10. Mis programas de radio en "Mas de Uno", Onda Cero Oviedo, 95.2.]**(https://github.com/jose-r-lopez/Fraudes-y-Timos/wiki/%F0%9F%93%9F-10.-Mis-programas-de-radio-en-%22Mas-de-Uno%22-(Onda-Cero-Oviedo,-95.2)
+- **📟 [10. Mis programas de radio en "Mas de Uno", Onda Cero Oviedo, 95.2.]** 
+ (https://github.com/jose-r-lopez/Fraudes-y-Timos/wiki/%F0%9F%93%9F-10.-Mis-programas-de-radio-en-%22Mas-de-Uno%22-(Onda-Cero-Oviedo,-95.2)
 
  
