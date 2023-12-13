@@ -2,7 +2,10 @@
 
 # 2022
 
-# **ATENCIÓN: ESTA PÁGINA YA NO SE MANTIENE!**. Los programas ahora se suben a este podcast: https://podcasters.amazon.com/podcasts/85cc8c2b-0339-4b29-a9f0-64207e3097d4
+# **ATENCIÓN: ¡ESTA PÁGINA YA NO SE MANTIENE!**. Los programas ahora se suben a estos podcast: 
+
+- IVOOX: https://go.ivoox.com/sq/2307847
+- Amazon Podcast: https://music.amazon.es/podcasts/85cc8c2b-0339-4b29-a9f0-64207e3097d4/hablemos-de-ciberseguridad-para-todos-con-j-redondo
 
 ***
 ## Octubre 2022
