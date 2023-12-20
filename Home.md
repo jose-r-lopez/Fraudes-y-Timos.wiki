@@ -25,7 +25,7 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
  
 ## 💵 Timos con pagos por adelantado (_Advance fee scams_)
 
-¡Próximamente!
+- [T1.E4] 💡 [A este delincuente no le faltan luces...](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E4.%20A%20este%20delincuente%20no%20le%20faltan%20luces.pdf)
 
 ## 🛒 Timos con Compras y Alquileres
 
