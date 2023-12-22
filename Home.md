@@ -11,6 +11,14 @@ En este Wiki iré subiendo **pequeños artículos** relacionados con cada uno de
 
 La idea es que voy a ir adaptando los guiones que hago para cada uno de estos programas en artículos cortos donde se explique, de una forma más sosegada y en clave de lectura ligera y **siempre para todos los públicos**, más detalles de dichos timos, con enlaces a noticias reales y otra información que complemente lo dicho en la radio / podcast. Además, servirá para clasificar los timos mejor y que así se puedan consultar de una forma más sencilla. 
 
+# ▶️ Infografías generales de ayuda
+
+![](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/images/Email.png)
+
+![](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/images/Msg.png)
+
+![](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/images/CEO.png)
+
 # ▶️ Artículos con consejos técnicas y trucos de ciberseguridad
 
 - [T1.E3] 🔐 [Crear una clave segura hacer la vida del delincuente más dura](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E3.%20Crear%20una%20clave%20segura%20hace%20la%20vida%20del%20delincuente%20m%C3%A1s%20dura.pdf)
@@ -41,7 +49,7 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 
 ## 🚨 Estafas que crean alarma a la víctima para que actúe irresponsablemente 
 
-¡Próximamente!
+- [T1.5] 📳 [No...¡Te prometo que no es Microsoft!](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E5.%20No%2C%20te%20prometo%20que%20no%20es%20Microsoft.pdf)
 
 ## 🐟 🦈 Phising y Spear Phising
 
