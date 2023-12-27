@@ -41,7 +41,7 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 
 ## 🤬 Extorsiones
 
-- [T1.E6] [¿Qué tal Clarice...? ¿Ya han dejado de secuestrar los ficheros?](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E6.%20El%20secuestro%20de%20los%20ficheros.pdf)
+- [T1.E6] 💀 [¿Qué tal Clarice...? ¿Ya han dejado de secuestrar los ficheros?](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E6.%20El%20secuestro%20de%20los%20ficheros.pdf)
 
 ## 🎒 Cibermulas de dinero y similares
 
