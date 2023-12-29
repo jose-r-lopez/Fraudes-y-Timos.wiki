@@ -42,6 +42,7 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 ## 🤬 Extorsiones
 
 - [T1.E6] 💀 [¿Qué tal Clarice...? ¿Ya han dejado de secuestrar los ficheros?](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E6.%20El%20secuestro%20de%20los%20ficheros.pdf)
+- [T1.E7] 🥸 [¡Este teléfono no es el de Lady Gaga!](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E7.%20Este%20tel%C3%A9fono%20no%20es%20el%20de%20Lady%20Gaga.pdf)
 
 ## 🎒 Cibermulas de dinero y similares
 
