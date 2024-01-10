@@ -26,8 +26,7 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 # ▶️ Artículos con consejos técnicas y trucos de ciberseguridad
 
 - [T1.E3] 🔐 [Crear una clave segura hace la vida del delincuente más dura](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E3.%20Crear%20una%20clave%20segura%20hace%20la%20vida%20del%20delincuente%20m%C3%A1s%20dura.pdf)
-
-
+- [T1.E9] 😤 [¿Seguro que quieres contratar ese seguro?](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E9.%20Los%20contratos%20pegajosos.pdf)
 
 ***
 
