@@ -28,6 +28,8 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 - [T1.E3] 🔐 [Crear una clave segura hace la vida del delincuente más dura](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E3.%20Crear%20una%20clave%20segura%20hace%20la%20vida%20del%20delincuente%20m%C3%A1s%20dura.pdf)
 - [T1.E9] 😤 [¿Seguro que quieres contratar ese seguro?](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E9.%20Los%20contratos%20pegajosos.pdf)
 - [T1.E11] 💉 [¿Quieres un antivirus? ¡Yo te dare decenas!](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E11.%20Quieres%20un%20antivirus.%20Yo%20te%20dare%20decenas.pdf)
+- [T1.E12] 😱 [¿Y si ya te han robado la clave...y no lo sabes?](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E12.%20Y%20si%20ya%20te%20han%20robado%20la%20clave%20y%20no%20lo%20sabes.pdf)
+
 ***
 
 ***
