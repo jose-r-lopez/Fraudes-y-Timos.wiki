@@ -54,9 +54,9 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 - [T1.E6] 💀 [¿Qué tal Clarice...? ¿Ya han dejado de secuestrar los ficheros?](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E6.%20El%20secuestro%20de%20los%20ficheros.pdf)
 - [T1.E7] 🥸 [¡Este teléfono no es el de Lady Gaga!](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E7.%20Este%20tel%C3%A9fono%20no%20es%20el%20de%20Lady%20Gaga.pdf)
 
-## 🎒 Cibermulas de dinero y similares
+## 🎒 Robos directos de dinero o estafas donde haces de "cibermula"
 
-¡Próximamente!
+- [T1.E15] 👶 [Cria cuervos: El timo del "falso hijo"](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E15.%20El%20timo%20del%20falso%20hijo.pdf?raw=true)
 
 ## 🚨 Estafas que crean alarma a la víctima para que actúe irresponsablemente 
 
