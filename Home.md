@@ -63,6 +63,10 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 - [T1.E5] 📳 [No...¡Te prometo que no es Microsoft!](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E5.%20No%2C%20te%20prometo%20que%20no%20es%20Microsoft.pdf)
 - [T1.E10] 📞📞 [El ratero siempre llama dos veces: El timo de la "doble llamada"](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E10.%20El%20timo%20de%20la%20doble%20llamada.pdf)
 
+## 🗂️ Timos donde se busca el robo de datos personales como principal efecto
+
+- [T1.E16] [📬 Piratas del Cartero: Cuando la estafa llega por carta física](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E16.%20Timos%20por%20carta%20f%C3%ADsica.pdf)
+
 ## 🐟 🦈 Phising y Spear Phising
 
 - [T1.E2] 🥷 [El fraude del CEO es algo muy feo](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E2.%20Esta%20muy%20feo%20esto%20de%20los%20fraudes%20del%20CEO.pdf)
