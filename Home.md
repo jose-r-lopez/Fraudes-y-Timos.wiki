@@ -27,10 +27,10 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 
 ## Consejos de ciberseguridad
 
-- [T1.E3] 🔐 [Crear una clave segura hace la vida del delincuente más dura](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E3.%20Crear%20una%20clave%20segura%20hace%20la%20vida%20del%20delincuente%20m%C3%A1s%20dura.pdf)
-- [T1.E9] 😤 [¿Seguro que quieres contratar ese seguro?](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E9.%20Los%20contratos%20pegajosos.pdf)
-- [T1.E11] 💉 [¿Quieres un antivirus? ¡Yo te dare decenas!](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E11.%20Quieres%20un%20antivirus.%20Yo%20te%20dare%20decenas.pdf)
-- [T1.E12] 😱 [¿Y si ya te han robado la clave...y no lo sabes?](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E12.%20Y%20si%20ya%20te%20han%20robado%20la%20clave%20y%20no%20lo%20sabes.pdf)
+- [T1.E3] 🔐 [Crear una clave segura hace la vida del delincuente más dura](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E3.%20Crear%20una%20clave%20segura%20hace%20la%20vida%20del%20delincuente%20m%C3%A1s%20dura.pdf?raw=true)
+- [T1.E9] 😤 [¿Seguro que quieres contratar ese seguro?](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E9.%20Los%20contratos%20pegajosos.pdf?raw=true)
+- [T1.E11] 💉 [¿Quieres un antivirus? ¡Yo te dare decenas!](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E11.%20Quieres%20un%20antivirus.%20Yo%20te%20dare%20decenas.pdf?raw=true)
+- [T1.E12] 😱 [¿Y si ya te han robado la clave...y no lo sabes?](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E12.%20Y%20si%20ya%20te%20han%20robado%20la%20clave%20y%20no%20lo%20sabes.pdf?raw=true)
 
 ## Formación en ciberseguridad
 
@@ -43,7 +43,7 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
  
 ## 💵 Timos con pagos por adelantado (_Advance fee scams_)
 
-- [T1.E4] 💡 [A este delincuente no le faltan luces...](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E4.%20A%20este%20delincuente%20no%20le%20faltan%20luces.pdf)
+- [T1.E4] 💡 [A este delincuente no le faltan luces...](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E4.%20A%20este%20delincuente%20no%20le%20faltan%20luces.pdf?raw=true)
 
 ## 🛒 Timos con Compras y Alquileres
 
@@ -51,8 +51,8 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 
 ## 🤬 Extorsiones
 
-- [T1.E6] 💀 [¿Qué tal Clarice...? ¿Ya han dejado de secuestrar los ficheros?](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E6.%20El%20secuestro%20de%20los%20ficheros.pdf)
-- [T1.E7] 🥸 [¡Este teléfono no es el de Lady Gaga!](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E7.%20Este%20tel%C3%A9fono%20no%20es%20el%20de%20Lady%20Gaga.pdf)
+- [T1.E6] 💀 [¿Qué tal Clarice...? ¿Ya han dejado de secuestrar los ficheros?](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E6.%20El%20secuestro%20de%20los%20ficheros.pdf?raw=true)
+- [T1.E7] 🥸 [¡Este teléfono no es el de Lady Gaga!](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E7.%20Este%20tel%C3%A9fono%20no%20es%20el%20de%20Lady%20Gaga.pdf?raw=true)
 
 ## 🎒 Robos directos de dinero o estafas donde haces de "cibermula"
 
@@ -60,15 +60,16 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 
 ## 🚨 Estafas que crean alarma a la víctima para que actúe irresponsablemente 
 
-- [T1.E5] 📳 [No...¡Te prometo que no es Microsoft!](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E5.%20No%2C%20te%20prometo%20que%20no%20es%20Microsoft.pdf)
-- [T1.E10] 📞📞 [El ratero siempre llama dos veces: El timo de la "doble llamada"](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E10.%20El%20timo%20de%20la%20doble%20llamada.pdf)
-- [T1.E17] 👻 [La compra que nunca fue](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E17.%20La%20compra%20que%20nunca%20fue.pdf)
+- [T1.E5] 📳 [No...¡Te prometo que no es Microsoft!](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E5.%20No%2C%20te%20prometo%20que%20no%20es%20Microsoft.pdf?raw=true)
+- [T1.E10] 📞📞 [El ratero siempre llama dos veces: El timo de la "doble llamada"](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E10.%20El%20timo%20de%20la%20doble%20llamada.pdf?raw=true)
+- [T1.E17] 👻 [La compra que nunca fue](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E17.%20La%20compra%20que%20nunca%20fue.pdf?raw=true)
 
 ## 🗂️ Timos donde se busca el robo de datos personales como principal efecto
 
-- [T1.E16] [📬 Piratas del Cartero: Cuando la estafa llega por carta física](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E16.%20Timos%20por%20carta%20f%C3%ADsica.pdf)
+- [T1.E16] [📬 Piratas del Cartero: Cuando la estafa llega por carta física](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E16.%20Timos%20por%20carta%20f%C3%ADsica.pdf?raw=true)
 
 ## 🐟 🦈 Phising y Spear Phising
 
-- [T1.E2] 🥷 [El fraude del CEO es algo muy feo](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E2.%20Esta%20muy%20feo%20esto%20de%20los%20fraudes%20del%20CEO.pdf)
-- [T1.E8] 📨 [La factura basura. El BEC (Business Email Compromise)](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E8.%20La%20factura%20basura.%20El%20BEC.pdf)
+- [T1.E2] 🥷 [El fraude del CEO es algo muy feo](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E2.%20Esta%20muy%20feo%20esto%20de%20los%20fraudes%20del%20CEO.pdf?raw=true)
+- [T1.E8] 📨 [La factura basura. El BEC (Business Email Compromise)](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E8.%20La%20factura%20basura.%20El%20BEC.pdf?raw=true)
+- [T1.E18] 🧐 [Buscadores de humo: ¡Cuidado con las búsquedas de Google y similares!](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E18.%20Buscadores%20que%20nos%20enga%C3%B1an.pdf?raw=true)
