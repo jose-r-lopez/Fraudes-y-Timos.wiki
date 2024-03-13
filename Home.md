@@ -48,6 +48,7 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 ## 🛒 Timos con Compras y Alquileres
 
 - [T1.E14] 💵 [Mentiras arriesgadas: El timo del falso ingreso por Bizum](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E14.%20El%20timo%20de%20Bizum.pdf?raw=true)
+- [T1.E20] 🥀 [Para bailar la ganga: Aunque lo tenga Amazon, puede ser un timo del copón](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E20.%20Para%20bailar%20la%20ganga.pdf?raw=true)
 
 ## 🤬 Extorsiones
 
