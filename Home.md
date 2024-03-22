@@ -75,3 +75,7 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 - [T1.E8] 📨 [La factura basura. El BEC (Business Email Compromise)](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E8.%20La%20factura%20basura.%20El%20BEC.pdf?raw=true)
 - [T1.E18] 🧐 [Buscadores de humo: ¡Cuidado con las búsquedas de Google y similares!](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E18.%20Buscadores%20que%20nos%20enga%C3%B1an.pdf?raw=true)
 - [T1.E19] 📱🤬 [El ratero siempre llama dos veces: Timos combinados con mensaje + llamada telefónica](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E19.%20Timos%20combinados.pdf?raw=true)
+
+## 😵 Timos donde puede ponerse en peligro tu integridad física
+
+- [T1.E23] 👮 [Juego de Trolas: El 'policía' que te pide pagar una fianza por tu hijo](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E23.%20La%20fianza%20del%20falso%20policia.pdf?raw=true)
