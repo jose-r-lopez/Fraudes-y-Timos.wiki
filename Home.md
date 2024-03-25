@@ -64,6 +64,8 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 - [T1.E17] 👻 [La compra que nunca fue](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E17.%20La%20compra%20que%20nunca%20fue.pdf?raw=true)
 - [T1.E21] 🧾 [Esa deuda no es mi vieja deuda gris: el timo de la falsa factura del banco](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E21.%20Mi%20vieja%20deuda%20gris.pdf?raw=true)
 - [T1.E22] ☠️ [Este muerto está muy vivo: el timo del contacto con cuenta robada](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E22.%20Familiar%20con%20cuenta%20robada.pdf?raw=true)
+- [T1.E24] 🤳 [Apuesta combinada: SMS + Llamada telefónica sincronizada para vaciarte las cuentas](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E24.%20Apuesta%20combinada.pdf?raw?true)
+
 
 ## 🗂️ Timos donde se busca el robo de datos personales como principal efecto
 
