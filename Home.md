@@ -13,6 +13,8 @@ Podcasts que se mantienen al día con los últimos programas emitidos:
 
 La idea es que voy a ir adaptando los guiones que hago para cada uno de estos programas en artículos cortos donde se explique, de una forma más sosegada y en clave de lectura ligera y **siempre para todos los públicos**, más detalles de dichos timos, con enlaces a noticias reales y otra información que complemente lo dicho en la radio / podcast. Además, servirá para clasificar los timos mejor y que así se puedan consultar de una forma más sencilla. 
 
+**NOTA**: Ten en cuenta que muchos timos pueden clasificarse en más de una categoría, por lo que esta división debe considerarse aproximada :)
+
 # ▶️ Infografías generales de ayuda
 
 ![](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/images/Email.png)
@@ -56,6 +58,7 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 ## 🎒 Robos directos de dinero o estafas donde haces de "cibermula"
 
 - [T1.E15] 👶 [Cria cuervos: El timo del "falso hijo"](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E15.%20El%20timo%20del%20falso%20hijo.pdf?raw=true)
+- [T1.E25] 🧓 [No es país para viejos: el timo de las residencias](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E25.%20Timo%20de%20las%20residencias.pdf?raw=true)
 
 ## 🚨 Estafas que crean alarma a la víctima para que actúe irresponsablemente 
 
@@ -71,7 +74,7 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 
 - [T1.E16] [📬 Piratas del Cartero: Cuando la estafa llega por carta física](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E16.%20Timos%20por%20carta%20f%C3%ADsica.pdf?raw=true)
 
-## 🐟 🦈 Phising y Spear Phising
+## 🐟 🦈 Phishing y Spear Phishing
 
 - [T1.E2] 🥷 [El fraude del CEO es algo muy feo](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E2.%20Esta%20muy%20feo%20esto%20de%20los%20fraudes%20del%20CEO.pdf?raw=true)
 - [T1.E8] 📨 [La factura basura. El BEC (Business Email Compromise)](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E8.%20La%20factura%20basura.%20El%20BEC.pdf?raw=true)
