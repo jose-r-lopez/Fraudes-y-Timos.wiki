@@ -35,6 +35,8 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 ## Formación en ciberseguridad
 
 - [T1.E13] 📓 [Quiero formarme...pero no tengo perfil técnico ☹](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E13.%20Quiero%20formarme%20y%20no%20tengo%20perfil%20tecnico.pdf?raw=true)
+- [T1.E26] 🤖 [Timos de nueva generación: el problema de las IAs](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E26.%20Timos%20de%20nueva%20generaci%C3%B3n%20el%20problema%20de%20las%20IAs.pdf) 
+
 ***
 
 ***
