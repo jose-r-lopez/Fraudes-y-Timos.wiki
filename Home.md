@@ -72,9 +72,10 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 - [T1.E24] 🤳 [Apuesta combinada: SMS + Llamada telefónica sincronizada para vaciarte las cuentas](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E24.%20Apuesta%20combinada.pdf?raw?true)
 
 
-## 🗂️ Timos donde se busca el robo de datos personales como principal efecto
+## 🗂️ Timos donde se busca el robo de datos personales y/o bancarios como principal efecto
 
 - [T1.E16] [📬 Piratas del Cartero: Cuando la estafa llega por carta física](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E16.%20Timos%20por%20carta%20f%C3%ADsica.pdf?raw=true)
+- [T1.E27] [💰 Hacienda no son todos: Timos con la campaña de la renta](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E27.%20Hacienda%20no%20son%20todos%20Timos%20con%20la%20campa%C3%B1a%20de%20la%20renta.pdf?raw=true)
 
 ## 🐟 🦈 Phishing y Spear Phishing
 
