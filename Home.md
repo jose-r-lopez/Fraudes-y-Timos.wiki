@@ -61,6 +61,7 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 
 - [T1.E15] 👶 [Cria cuervos: El timo del "falso hijo"](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E15.%20El%20timo%20del%20falso%20hijo.pdf?raw=true)
 - [T1.E25] 🧓 [No es país para viejos: el timo de las residencias](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E25.%20Timo%20de%20las%20residencias.pdf?raw=true)
+- [T1.E28] 💼 [Cuando el grajo vuela bajo no te fíes de un trabajo: Timos con falsos empleos](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E28.%20Falsas%20ofertas%20de%20empleo.pdf?raw=true)
 
 ## 🚨 Estafas que crean alarma a la víctima para que actúe irresponsablemente 
 
