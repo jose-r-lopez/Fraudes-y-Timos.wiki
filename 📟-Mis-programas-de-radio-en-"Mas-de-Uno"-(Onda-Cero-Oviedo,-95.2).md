@@ -6,11 +6,11 @@
 
 - **YouTube**: https://www.youtube.com/playlist?list=PL8v8CMTNtRtgws2I42ETSBG59kg9w6IFx
 - **IVOOX**: https://go.ivoox.com/sq/2307847
-- **Amazon **Podcast: https://music.amazon.es/podcasts/85cc8c2b-0339-4b29-a9f0-64207e3097d4/hablemos-de-ciberseguridad-para-todos-con-j-redondo
+- **Amazon Podcast**: https://music.amazon.es/podcasts/85cc8c2b-0339-4b29-a9f0-64207e3097d4/hablemos-de-ciberseguridad-para-todos-con-j-redondo
 
 
 
-
+***
 ***
 ## Octubre 2022
 ***
