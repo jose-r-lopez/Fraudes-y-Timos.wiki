@@ -1,4 +1,4 @@
-¡Bienvenido al wiki de Fraudes y Timos! 
+# **¡Bienvenido al wiki de Fraudes y Timos!**
 
 <p align="center">
   <img width="250px" src="https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/images/Logo.png" />
@@ -6,7 +6,7 @@
 
 En este Wiki iré subiendo **pequeños artículos** relacionados con cada uno de los programas que hago en _"Más de Uno"_ (Onda Cero Oviedo, 95.2) de los que también tengo un **podcast** donde subo semanalmente el programa:
 
-Podcasts que se mantienen al día con los últimos programas emitidos:
+🎙️ **Podcasts** que se mantienen al día con los últimos programas emitidos:
 - **IVOOX**: https://go.ivoox.com/sq/2307847
 - **Amazon Podcast**: https://music.amazon.es/podcasts/85cc8c2b-0339-4b29-a9f0-64207e3097d4/hablemos-de-ciberseguridad-para-todos-con-j-redondo
 - **Mi canal de YouTube**: https://www.youtube.com/channel/UCrB3D_97pYWlfBZBmCJiYzw
@@ -15,7 +15,7 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 
 **NOTA**: Ten en cuenta que muchos timos pueden clasificarse en más de una categoría, por lo que esta división debe considerarse aproximada :)
 
-# ▶️ Infografías generales de ayuda
+# ▶️ 🏞️ Infografías generales de ayuda
 
 ![](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/images/Email.png)
 
@@ -23,16 +23,32 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 
 ![](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/images/CEO.png)
 
-# ▶️ Artículos con consejos técnicas y trucos de ciberseguridad
+***
 
-## Consejos de ciberseguridad
+# ▶️ 📺 Intervenciones en el programa "Conexión Asturias" (RTPA)
+
+- **[26/04/2024]** [Enlace al programa](https://www.rtpa.es/video:Conexion%20Asturias_551714226836.html) (a partir del -10:35)
+> - Influencers que hacen estafas piramidales 
+> - Falsas tiendas en RRSS 
+> - QRishing
+
+- **[19/04/2024]** [Enlace al programa](https://www.rtpa.es/video:Conexion%20Asturias_551713611895.html) (a partir del -9:30)
+> - IA y fraudes
+> - Timos telefónicos
+> - Estafas con la declaración de la renta
+
+***
+
+# ▶️ 📝 Artículos con consejos técnicas y trucos de ciberseguridad
+
+## ☝️ Consejos de ciberseguridad
 
 - [T1.E3] 🔐 [Crear una clave segura hace la vida del delincuente más dura](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E3.%20Crear%20una%20clave%20segura%20hace%20la%20vida%20del%20delincuente%20m%C3%A1s%20dura.pdf?raw=true)
 - [T1.E9] 😤 [¿Seguro que quieres contratar ese seguro?](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E9.%20Los%20contratos%20pegajosos.pdf?raw=true)
 - [T1.E11] 💉 [¿Quieres un antivirus? ¡Yo te dare decenas!](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E11.%20Quieres%20un%20antivirus.%20Yo%20te%20dare%20decenas.pdf?raw=true)
 - [T1.E12] 😱 [¿Y si ya te han robado la clave...y no lo sabes?](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E12.%20Y%20si%20ya%20te%20han%20robado%20la%20clave%20y%20no%20lo%20sabes.pdf?raw=true)
 
-## Formación en ciberseguridad
+## ✒️ Formación en ciberseguridad
 
 - [T1.E13] 📓 [Quiero formarme...pero no tengo perfil técnico ☹](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E13.%20Quiero%20formarme%20y%20no%20tengo%20perfil%20tecnico.pdf?raw=true)
 - [T1.E26] 🤖 [Timos de nueva generación: el problema de las IAs](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E26.%20Timos%20de%20nueva%20generaci%C3%B3n%20el%20problema%20de%20las%20IAs.pdf) 
@@ -41,7 +57,7 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 
 ***
 
-# ▶️ Artículos donde se habla de fraudes concretos
+# ▶️ 🕵️ Artículos donde se habla de fraudes concretos
  
 ## 💵 Timos con pagos por adelantado (_Advance fee scams_)
 
