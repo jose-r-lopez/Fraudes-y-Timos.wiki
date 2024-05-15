@@ -66,6 +66,7 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 ## 💵 Timos con pagos por adelantado (_Advance fee scams_)
 
 - [T1.E4] 💡 [A este delincuente no le faltan luces...](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E4.%20A%20este%20delincuente%20no%20le%20faltan%20luces.pdf?raw=true)
+- [T1.E30] 🍺 [Timo de verano y otras bebidas fraudulentas: El timo de la cerverza](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E30.%20Timo%20de%20la%20cerveza.pdf?raw=true)
 
 ## 🛒 Timos con Compras y Alquileres
 
