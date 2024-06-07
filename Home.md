@@ -80,10 +80,10 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 
 ## 🎒 Robos directos de dinero o estafas donde haces de "cibermula"
 
-- [T1.E15] 👶 [Cria cuervos: El timo del "falso hijo"](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E15.%20El%20timo%20del%20falso%20hijo.pdf?raw=true)
+- [T1.E15] 👶 [Cría cuervos: El timo del "falso hijo"](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E15.%20El%20timo%20del%20falso%20hijo.pdf?raw=true)
 - [T1.E25] 🧓 [No es país para viejos: el timo de las residencias](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E25.%20Timo%20de%20las%20residencias.pdf?raw=true)
 - [T1.E28] 💼 [Cuando el grajo vuela bajo no te fíes de un trabajo: Timos con falsos empleos](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E28.%20Falsas%20ofertas%20de%20empleo.pdf?raw=true)
-- [T1.E30] 🐴 [El troyano suscriptor que a tu cartera causa dolor](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E31.%20El%20troyano%20suscriptor.pdf?raw=true)
+- [T1.E31] 🐴 [El troyano suscriptor que a tu cartera causa dolor](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E31.%20El%20troyano%20suscriptor.pdf?raw=true)
 
 
 ## 🚨 Estafas que crean alarma a la víctima para que actúe irresponsablemente 
@@ -94,12 +94,14 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 - [T1.E21] 🧾 [Esa deuda no es mi vieja deuda gris: el timo de la falsa factura del banco](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E21.%20Mi%20vieja%20deuda%20gris.pdf?raw=true)
 - [T1.E22] ☠️ [Este muerto está muy vivo: el timo del contacto con cuenta robada](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E22.%20Familiar%20con%20cuenta%20robada.pdf?raw=true)
 - [T1.E24] 🤳 [Apuesta combinada: SMS + Llamada telefónica sincronizada para vaciarte las cuentas](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E24.%20Apuesta%20combinada.pdf?raw?true)
-- [T1.E31] 📎 [El algodón no engaña, pero la notificación web sí](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E32.%20Notificaciones%20web.pdf?raw=true)
+- [T1.E32] 📎 [El algodón no engaña, pero la notificación web sí](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E32.%20Notificaciones%20web.pdf?raw=true)
 
 ## 🗂️ Timos donde se busca el robo de datos personales y/o bancarios como principal efecto
 
-- [T1.E16] [📬 Piratas del Cartero: Cuando la estafa llega por carta física](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E16.%20Timos%20por%20carta%20f%C3%ADsica.pdf?raw=true)
-- [T1.E27] [💰 Hacienda no son todos: Timos con la campaña de la renta](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E27.%20Hacienda%20no%20son%20todos%20Timos%20con%20la%20campa%C3%B1a%20de%20la%20renta.pdf?raw=true)
+- [T1.E16] 📬 [Piratas del Cartero: Cuando la estafa llega por carta física](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E16.%20Timos%20por%20carta%20f%C3%ADsica.pdf?raw=true)
+- [T1.E27] 💰 [Hacienda no son todos: Timos con la campaña de la renta](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E27.%20Hacienda%20no%20son%20todos%20Timos%20con%20la%20campa%C3%B1a%20de%20la%20renta.pdf?raw=true)
+- [T1.E33] 🎃 [Mentiras arriesgadas: gato por liebre en la segunda mano](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E33.%20Estafas%20en%20la%20segunda%20mano.pdf?raw=true)
+
 
 ## 🐟 🦈 Phishing y Spear Phishing
 
