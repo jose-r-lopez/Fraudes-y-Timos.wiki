@@ -27,6 +27,11 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 
 # ▶️ 📺 Intervenciones en el programa "Conexión Asturias" (RTPA) y en la Radio del Principado de Asturias (RPA)
 
+- **[07/06/2024]** [Enlace al programa "Conexión Asturias" de la TPA](https://www.rtpa.es/video:Conexion%20Asturias_551717847188.html) (a partir del -10:16)
+> - Robos de datos a empresas y las consecuencias que tiene a la hora de hacer estafas
+> - El timo del falso sorteo de la CTA Asturiana
+> - Anuncios falsos que se hacen pasar por un aviso de Windows para engañarte
+
 - **[29/04/2024]** [Reportaje en la RPA sobre los peligros de YouTube y el modo para niños](https://www.rtpa.es/audio:s%20RPA_1714380413.html)
 
 - **[26/04/2024]** [Enlace al programa "Conexión Asturias" de la TPA](https://www.rtpa.es/video:Conexion%20Asturias_551714226836.html) (a partir del -10:35)
