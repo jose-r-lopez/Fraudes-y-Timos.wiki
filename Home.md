@@ -118,3 +118,4 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 ## 😵 Timos donde puede ponerse en peligro tu integridad física
 
 - [T1.E23] 👮 [Juego de Trolas: El 'policía' que te pide pagar una fianza por tu hijo](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E23.%20La%20fianza%20del%20falso%20policia.pdf?raw=true)
+- [T1.E34] 🐍 [Es peligroso andar ahí fuera, escucha esto](https://github.com/jose-r-lopez/Fraudes-y-Timos/blob/main/Case%20Files/T1E34.%20Grooming%20y%20ataques%20a%20la%20infancia.pdf?raw=true)
