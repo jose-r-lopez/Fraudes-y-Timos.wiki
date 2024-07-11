@@ -27,6 +27,12 @@ La idea es que voy a ir adaptando los guiones que hago para cada uno de estos pr
 
 # ▶️ 📺 Intervenciones en el programa "Conexión Asturias" (RTPA) y en la Radio del Principado de Asturias (RPA)
 
+- **[05/07/2024]** [Enlace al programa "Conexión Asturias" de la TPA](https://lnkd.in/d_xswgb2) (a partir del -01:58:15)
+> - Precauciones generales al recibir mensajes
+> - Páginas fraudulentas: La falsa venta de billetes del AVE a Asturias
+> - El peligro del ransomware y la detección de malware con Virustotal
+> - La política de backup para todos 3-2-1
+
 - **[07/06/2024]** [Enlace al programa "Conexión Asturias" de la TPA](https://www.rtpa.es/video:Conexion%20Asturias_551717847188.html) (a partir del -10:16)
 > - Robos de datos a empresas y las consecuencias que tiene a la hora de hacer estafas
 > - El timo del falso sorteo de la CTA Asturiana
